@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atravor</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="cursor"></div>
+<canvas id="particles"></canvas>
+
+<nav>
+<div class="logo">Dev Atravor</div>
+
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+
+<section class="hero">
+
+<img src="skin.png" class="avatar" alt="Atravor Skin">
+
+<h1>Atravor</h1>
+
+<p class="typing"></p>
+
+<div class="hero-buttons">
+<a class="btn primary" href="#projects">View Work</a>
+<a class="btn secondary" href="#contact">Contact</a>
+</div>
+
+</section>
+
+
+<section id="services">
+
+<h2 class="section-title reveal">Services</h2>
+
+<div class="grid">
+
+<div class="card tilt reveal">
+<div class="card-icon">⚙️</div>
+<h3>Plugin Development</h3>
+<p>Custom Minecraft plugins and server mechanics.</p>
+</div>
+
+<div class="card tilt reveal">
+<div class="card-icon">🛠️</div>
+<h3>Server Setup</h3>
+<p>Professional Paper / Spigot server setup and optimization.</p>
+</div>
+
+<div class="card tilt reveal">
+<div class="card-icon">📦</div>
+<h3>Plugin Configurations</h3>
+<p>Advanced configs for popular Minecraft plugins.</p>
+</div>
+
+<div class="card tilt reveal">
+<div class="card-icon">🎮</div>
+<h3>Game Modes</h3>
+<p>Lifesteal, Skyblock, SMP, PvP and custom systems.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="section-title reveal">Projects</h2>
+
+<div class="grid">
+
+<div class="project tilt reveal" onclick="openProject('lifesteal')">
+<h3>Lifesteal SMP</h3>
+<p>Custom heart stealing mechanics.</p>
+</div>
+
+<div class="project tilt reveal" onclick="openProject('practice')">
+<h3>Practice PvP</h3>
+<p>Ranked duels and matchmaking.</p>
+</div>
+
+<div class="project tilt reveal" onclick="openProject('skyblock')">
+<h3>Skyblock</h3>
+<p>Advanced island upgrades.</p>
+</div>
+
+</section>
+
+
+<section id="contact" class="contact">
+
+<h2 class="section-title reveal">Contact</h2>
+
+<p class="reveal">Interested in working together?</p>
+
+<p class="reveal">
+Discord: <strong>asitis_</strong>
+</p>
+
+<a class="discord-btn reveal"
+href="https://discord.com/users/asitis_"
+target="_blank">
+Add me on Discord
+</a>
+
+</section>
+
+
+<footer>
+© 2026 Atravor
+</footer>
+
+
+<script src="script.js"></script>
+<div id="projectModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeProject()">×</span>
+
+<h2 id="modal-title"></h2>
+
+<div id="server-list"></div>
+
+<div id="server-info"></div>
+
+</div>
+
+</div>
+</body>
+</html>
