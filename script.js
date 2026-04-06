@@ -106,8 +106,8 @@ discord:"https://discord.gg/lifesteal"
 
 practice:[
 {
-ip:"practice.example.net",
-discord:"https://discord.gg/practice"
+ip:"play.boatsmp.fun",
+discord:"https://discord.gg/Xf3h7K4k3d"
 }
 ],
 
